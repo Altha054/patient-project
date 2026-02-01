@@ -1,0 +1,5 @@
+src/config_local.py
+patient.db
+ci.db
+__pycache__/
+.pytest_cache/
